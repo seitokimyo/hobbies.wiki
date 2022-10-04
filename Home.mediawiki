@@ -1,2 +1,5 @@
 Benvenuti! 
 Questo è il wiki dedicato alla ricerca degli hobbies.
+
+==Perché questa pagina?==
+La pagina è stata realizzata per sviluppare una ricerca sugli hobbies
