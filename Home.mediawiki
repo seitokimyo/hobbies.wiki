@@ -16,8 +16,8 @@ Calcio
 <br>Sport in tv
 <br>Escursionismo
 <br>Computer e programmazione
-<br>Enigmistica
-<br>Scacchi
+<br>[https://en.wikipedia.org/wiki/Enigmistica Enigmistica]
+<br>[https://en.wikipedia.org/wiki/Scacchi Scacchi]
 <br>Blogging
 <br>Musica
 <br>Meditazione
