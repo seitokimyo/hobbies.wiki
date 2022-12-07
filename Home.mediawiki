@@ -16,16 +16,16 @@ Calcio
 <br>Sport in tv
 <br>Escursionismo
 <br>Computer e programmazione
-Enigmistica
-Scacchi
-Blogging
-Musica
-Meditazione
-Viaggi
-Corsa
-[https://it.wikipedia.org/wiki/Categoria:Nutrizione Nutrizione]
-[https://en.wikipedia.org/wiki/Retrocomputing Retrocomputing]
-Miglioramento personale
+<br>Enigmistica
+<br>Scacchi
+<br>Blogging
+<br>Musica
+<br>Meditazione
+<br>Viaggi
+<br>Corsa
+<br>[https://it.wikipedia.org/wiki/Categoria:Nutrizione Nutrizione]
+<br>[https://en.wikipedia.org/wiki/Retrocomputing Retrocomputing]
+<br>Miglioramento personale
 
 ==Riferimenti==
 La pagina di Wikipedia [https://en.wikipedia.org/wiki/List_of_hobbies List of Hobbies]
