@@ -11,11 +11,11 @@ Non ho preclusioni, al momento sono in ricerca di un hobby creativo
 Calcio
 <br>Fiorentina
 <br>Palestra
-Lettura
-Tv estere
-Sport in tv
-Escursionismo
-Computer e programmazione
+<br>Lettura
+<br>Tv estere
+<br>Sport in tv
+<br>Escursionismo
+<br>Computer e programmazione
 Enigmistica
 Scacchi
 Blogging
