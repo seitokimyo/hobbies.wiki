@@ -18,11 +18,12 @@ Calcio
 <br>Computer e programmazione
 <br>[https://it.wikipedia.org/wiki/Enigmistica Enigmistica]
 <br>[https://it.wikipedia.org/wiki/Scacchi Scacchi]
-<br>Blogging
+<br>Blogging 
+<br>[https://it.wikipedia.org/wiki/Wiki Wiki]
 <br>Musica
-<br>Meditazione
+<br>[https://it.wikipedia.org/wiki/Meditazione Meditazione]
 <br>Viaggi
-<br>Corsa
+<br>Jogging [https://it.wikipedia.org/wiki/Jogging Jogging]
 <br>[https://it.wikipedia.org/wiki/Categoria:Nutrizione Nutrizione]
 <br>[https://en.wikipedia.org/wiki/Retrocomputing Retrocomputing]
 <br>Miglioramento personale
